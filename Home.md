@@ -8,3 +8,4 @@ Here you can find all of this mod's crafting recipes.
 
 ### Blocks:
 * [Rainbow Concrete](https://github.com/RavenholmZombie/Just-A-Basic-Concrete-Mod/wiki/Rainbow-Concrete)
+* [Concrete Bricks](https://github.com/RavenholmZombie/Just-A-Basic-Concrete-Mod/wiki/Concrete-Bricks)
